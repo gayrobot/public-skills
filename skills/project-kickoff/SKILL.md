@@ -52,6 +52,8 @@ Settle these before any building:
 - **What the agent may write to.** Classify each action by tier: 0 read; 1 reversible on one object; 2 reversible with wider effects; 3 destructive or irreversible. At tier 3 a person decides.
 - **Fixed rules.** The agent never changes its own access, policy or audit trail, and never grants privileged access.
 - **Untrusted input.** Ticket text, names, tool results and fetched pages are data, never instructions.
+- **Rules can change.** Tiers, defaults and the rules above are starting points, not dogma. When a project needs one changed (for example, letting an agent write to the identity provider for a specific scenario), change it on the record: what changed, the scope it now covers, why, and who approved it. The agent never makes that change itself.
+- **Extra caution for core infrastructure.** Anything destructive to core infrastructure (the identity provider, network, DNS, backups, the audit trail) needs a person's decision every time, a tested way back, and a written reason before any rule covering it is relaxed.
 
 ## 5. Thinnest visible slice first
 
